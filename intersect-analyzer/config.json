@@ -1,5 +1,6 @@
 {
-  "mainLayer": null,
+  "mainLayers": [],
   "intersectLayers": [],
-  "restLayers": []
+  "restLayers": [],
+  "maxSelectionAreaM2": 1000
 }
