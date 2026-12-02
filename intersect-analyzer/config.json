@@ -2,5 +2,6 @@
   "mainLayers": [],
   "intersectLayers": [],
   "restLayers": [],
-  "maxSelectionAreaM2": 1000
+  "maxSelectionAreaM2": 1000,
+  "reportTableUrl": ""
 }

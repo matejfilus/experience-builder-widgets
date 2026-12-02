@@ -2,7 +2,7 @@
   "name": "intersect-analyzer",
   "label": "Intersect Analyzer",
   "type": "widget",
-  "version": "0.11.4",
+  "version": "0.12.5",
   "exbVersion": "1.17.0",
   "author": "Matej Filús",
   "description": "Widget na vyhodnotenie intersectu s podporou feature layers a map service sublayers.",
@@ -16,7 +16,7 @@
     "jimu-ui"
   ],
   "defaultSize": {
-    "width": 500,
+    "width": 300,
     "height": 700,
     "autoHeight": true
   }
