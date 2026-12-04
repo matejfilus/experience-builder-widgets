@@ -2,10 +2,10 @@
   "name": "intersect-analyzer",
   "label": "Intersect Analyzer",
   "type": "widget",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "exbVersion": "1.17.0",
   "author": "Matej Filús",
-  "description": "Widget na vyhodnotenie intersectu s podporou feature layers a map service sublayers.",
+  "description": "Widget na vyhodnotenie intersectu a generovanie UPI reportu. Widget podporuje feature layers a map service sublayers.",
   "copyright": "",
   "license": "",
   "properties": {
