@@ -1,0 +1,21 @@
+{
+  "name": "ekoindex-analyzer",
+  "label": "EkoIndex Analyzer",
+  "type": "widget",
+  "version": "0.2.4",
+  "exbVersion": "1.17.0",
+  "author": "Matej Filús",
+  "description": "Prototyp výpočtu Ekoindexu nad vstupnou vrstvou alebo z rozlôh plôch.",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "translatedLocales": [
+    "sk"
+  ],
+  "defaultSize": {
+    "width": 360,
+    "height": 640
+  },
+  "properties": {}
+}
